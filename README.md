@@ -2,8 +2,7 @@
 <p align="center">
   <img src="./assets/header.svg" width="100%" alt="Surabhi Sonkar" />
 </p>
-# Surabhi Sonkar
- 
+
 **Software Engineer · Java · Python**
  
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![REST APIs](https://img.shields.io/badge/REST%20APIs-5C2D91?style=flat-square) ![Asynchronous processing](https://img.shields.io/badge/Asynchronous%20processing-E36209?style=flat-square) ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square)
